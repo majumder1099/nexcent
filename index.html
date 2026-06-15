@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nexcent</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  background: #000;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.wrapper {
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+}
+.wrapper img {
+  display: block;
+  max-width: 900px;
+  width: 90vw;
+  border-radius: 8px;
+  box-shadow: 0 8px 40px rgba(0,0,0,0.4);
+}
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background .3s;
+}
+.wrapper:hover .overlay {
+  background: rgba(0,0,0,0.3);
+}
+.overlay span {
+  color: #fff;
+  font-family: 'Segoe UI', sans-serif;
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-shadow: 0 2px 12px rgba(0,0,0,0.4);
+}
+</style>
+</head>
+<body>
+  <a class="wrapper" href="YOUR_GITHUB_LINK_HERE" target="_blank">
+    <img src="nexcent.png" alt="Nexcent">
+    <div class="overlay">
+      <span>Go to Live Webflow</span>
+    </div>
+  </a>
+</body>
+</html>
